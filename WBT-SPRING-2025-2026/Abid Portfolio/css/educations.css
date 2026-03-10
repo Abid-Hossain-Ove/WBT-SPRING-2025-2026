@@ -1,0 +1,56 @@
+.education-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+  gap: 18px;
+  padding: 24px 0;
+}
+
+.education-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.education-card .top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.education-card img {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 8px;
+}
+
+.education-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.education-card .subtitle {
+  color: var(--muted);
+  margin: 0;
+}
+
+.education-card ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.education-card li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .education-list {
+    grid-template-columns: 1fr;
+  }
+}
